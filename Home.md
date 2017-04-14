@@ -7,6 +7,8 @@ This set of scripts needs to be used in Unity 5.x.
 I use them to create my games with graphics made with Microsoft Paint© and a Mouse.
 You can play most of them on my itch.io page : [https://rmshr.itch.io/](https://rmshr.itch.io/)
 
+It's a basic Behaviour Tree for narrative games.
+
 # Parts
 1. Principles of PaintProcess
 2. Example
