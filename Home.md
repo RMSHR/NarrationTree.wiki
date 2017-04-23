@@ -53,13 +53,19 @@ A Basic Hierarchy in Unity for a condition and an effect is :
 
 Direction Main
 - Direction Part 1
--- Condition 1 (Input Keyboard left)
---- Effect 1 (Create sound)
---- Effect 2 (Change sprite)
--- Condition 2 (Input Keyboard right)
---- Effect 1 (Change Animator State Trigger)
---- Effect 2 (Create sound)
---- Effect 3 (Change Part to Next)
+    Condition 1 (Input Keyboard left)
+        Branch 1
+            Effect 1 (Create sound)
+            Effect 2 (Change sprite)
+        Branch 2
+            Effect 1 (Create sound)
+            Effect 2 (Change sprite)
+    Condition 2 (Input Keyboard right)
+        Branch 
+            Effect 1 (Change Animator State Trigger)
+            Effect 2 (Create sound)
+            Effect 3 (Change Part to Next)
 - Direction Part 2
--- Condition (delay 1s)
---- Effect (Change Scene)
+    Condition (delay 1s)
+        Branch
+            Effect (Change Scene)
