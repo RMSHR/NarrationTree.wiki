@@ -48,24 +48,9 @@ I use a speciale script to keep variables in runtime : Store.
 
 It's a class that just have one integer value. I have a lot of scripts to add, substract, multiply, divide. I also have conditions to check all theses values.
 
-# Example
-A Basic Hierarchy in Unity for a condition and an effect is : 
-
-Direction Main
-Direction Part 1
-    Condition 1 (Input Keyboard left)
-        Branch 1
-            Effect 1 (Create sound)
-            Effect 2 (Change sprite)
-        Branch 2
-            Effect 1 (Create sound)
-            Effect 2 (Change sprite)
-    Condition 2 (Input Keyboard right)
-        Branch 
-            Effect 1 (Change Animator State Trigger)
-            Effect 2 (Create sound)
-            Effect 3 (Change Part to Next)
-Direction Part 2
-    Condition (delay 1s)
-        Branch
-            Effect (Change Scene)
+# Application
+1. Download or Clone the project
+2. Copy assets in your Unity 3D project
+3. A new Menu Item appeared : "Narration Tree". Clic on it and select "Create base Narration Tree".
+4. You now have a basic Narration Tree in your Hierarchy. You will always need a DirectionMain, a Direction Part, a SuperCondition (and a condition), a Branch and an Effect.
+5. Respect the hierarchy and it should be ok. 
