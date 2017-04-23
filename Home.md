@@ -52,7 +52,7 @@ It's a class that just have one integer value. I have a lot of scripts to add, s
 A Basic Hierarchy in Unity for a condition and an effect is : 
 
 Direction Main
-- Direction Part 1
+Direction Part 1
     Condition 1 (Input Keyboard left)
         Branch 1
             Effect 1 (Create sound)
@@ -65,7 +65,7 @@ Direction Main
             Effect 1 (Change Animator State Trigger)
             Effect 2 (Create sound)
             Effect 3 (Change Part to Next)
-- Direction Part 2
+Direction Part 2
     Condition (delay 1s)
         Branch
             Effect (Change Scene)
